@@ -1,0 +1,76 @@
+{
+  "commands": [
+    "python3",
+    "docker",
+    "kill"
+  ],
+  "description": "Unified chart-first system monitor, AI agent watchdog, local dev ports, and Docker controller for Zeron.",
+  "entry": "init.luau",
+  "icon": "icon.svg",
+  "id": "dev-ops",
+  "name": "Dev Monitor & Services",
+  "permissions": [
+    "ui.add",
+    "sessions.read",
+    "pages.add",
+    "links.open",
+    "navigate",
+    "commands",
+    "notifications",
+    "clipboard",
+    "compose"
+  ],
+  "settings": [
+    {
+      "default": true,
+      "description": "Display a compact health strip, CPU/RAM sparkline, and active ports/containers summary at the bottom of the left sidebar.",
+      "id": "show_sidebar_meter",
+      "kind": "switch",
+      "label": "Show live monitor card in sidebar footer"
+    },
+    {
+      "default": true,
+      "description": "Attach clickable localhost preview badges next to sessions whose worktree has a listening dev server.",
+      "id": "show_session_badges",
+      "kind": "switch",
+      "label": "Show :port badges beside sessions"
+    },
+    {
+      "default": false,
+      "description": "Show background utility ports (such as Clash Verge or desktop daemons) alongside dev servers.",
+      "id": "show_system_ports",
+      "kind": "switch",
+      "label": "Include system & proxy ports"
+    },
+    {
+      "default": true,
+      "description": "Send a desktop notification (5-minute cooldown) when memory pressure reaches Critical or RAM exceeds 85%.",
+      "id": "alert_high_ram",
+      "kind": "switch",
+      "label": "Alert when system health becomes Critical"
+    },
+    {
+      "default": true,
+      "description": "Send a desktop notification if a Zeron agent session stays waiting for input for more than 10 minutes.",
+      "id": "alert_waiting_sessions",
+      "kind": "switch",
+      "label": "Alert when an agent waits for you > 10m"
+    }
+  ],
+  "signature": {
+    "files": {
+      "LICENSE": "685d4094868504dca187884802a8acd6cc8ae2a8868002f0326e5d3dd9144a7b",
+      "README.md": "c6aa1a9233fc14b4edf215747132d003d8e67565b5dc06175ba6dded41e82889",
+      "collector.luau": "0fa376a78ae3b21cd74e52775332d05983021a3ce57ebf3e5ec40c905543bf0f",
+      "icon.svg": "b0a7b40253c72128d55dccd4ac4661e2e4bdc799385143eaeafb65e8d054754c",
+      "init.luau": "54b85b99ecdb852b3caee51b037c9dbbf7596efa0776c0a9bba28cf12e3f75cd",
+      "locales/en.json": "c5f81f03408be1d8ac202ecb81ba3c3d25ed35d2562912c2f317dd44dea0819d",
+      "locales/zh-Hans.json": "f279a320029265f706a36be1f108f0b802e7b1935033320d7c83faa6349034d8",
+      "page.luau": "fd86df2dbe55081900da0ac23510942d280ba3ed9e6b78e6b6f2617cfae333d2",
+      "zeron.luau": "a5f50d8840907893142590b024a095b0f39d1d28aaa06589708f73f8ac01c98d"
+    },
+    "key": "CEhgRTAsDW61sbIAJrqPt_yoJaAOzjd9nxAob7s7RdA",
+    "sig": "jQ_TwgDEn6Eh8s1cdJaDEkiW-ZnEhMAnhwW54ncfFKLzHDbTsINywgbRyxAZ2N8DOAwscylTpf7J5CNuyGOdCA"
+  },
+  "version": "1.1.1"
+}
